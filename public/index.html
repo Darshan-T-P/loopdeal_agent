@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LoopDeal Agent</title>
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+        background-color: #f3f4f6;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        height: 100vh;
+      }
+      #chat-container {
+        width: 100%;
+        max-width: 600px;
+        background: white;
+        display: flex;
+        flex-direction: column;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+      }
+      #header {
+        padding: 20px;
+        border-bottom: 1px solid #e5e7eb;
+        background: #fff;
+        text-align: center;
+        font-weight: bold;
+        font-size: 1.2rem;
+      }
+      #messages {
+        flex: 1;
+        padding: 20px;
+        overflow-y: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+      }
+      .message {
+        padding: 10px 15px;
+        border-radius: 10px;
+        max-width: 80%;
+        line-height: 1.5;
+      }
+      .user {
+        align-self: flex-end;
+        background-color: #3b82f6;
+        color: white;
+      }
+      .agent {
+        align-self: flex-start;
+        background-color: #f3f4f6;
+        color: #1f2937;
+      }
+      .thought {
+        font-size: 0.85rem;
+        color: #6b7280;
+        margin-bottom: 5px;
+        font-style: italic;
+        border-left: 2px solid #ddd;
+        padding-left: 10px;
+      }
+      #input-area {
+        padding: 20px;
+        border-top: 1px solid #e5e7eb;
+        display: flex;
+        gap: 10px;
+        background: #fff;
+      }
+      input {
+        flex: 1;
+        padding: 12px;
+        border: 1px solid #d1d5db;
+        border-radius: 8px;
+        outline: none;
+      }
+      button {
+        padding: 12px 24px;
+        background-color: #3b82f6;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: bold;
+      }
+      button:disabled {
+        background-color: #9ca3af;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="chat-container">
+      <div id="header">LoopDeal Agent 🤖</div>
+      <div id="messages"></div>
+      <div id="input-area">
+        <input
+          type="text"
+          id="userInput"
+          placeholder="Ask me to find a product..."
+          autocomplete="off"
+        />
+        <button id="sendBtn">Send</button>
+      </div>
+    </div>
+
+    <script>
+      // Generate or retrieve Session ID
+      let sessionId = localStorage.getItem("agentSessionId");
+      if (!sessionId) {
+        sessionId = "sess-" + Math.random().toString(36).substr(2, 9);
+        localStorage.setItem("agentSessionId", sessionId);
+      }
+      console.log("Current Session:", sessionId);
+
+      const messagesDiv = document.getElementById("messages");
+      const input = document.getElementById("userInput");
+      const sendBtn = document.getElementById("sendBtn");
+
+      function appendMessage(text, sender, isThought = false) {
+        const div = document.createElement("div");
+        div.className = isThought ? "thought" : `message ${sender}`;
+        div.innerText = text;
+        messagesDiv.appendChild(div);
+        messagesDiv.scrollTop = messagesDiv.scrollHeight;
+      }
+
+      async function sendMessage() {
+        const text = input.value.trim();
+        if (!text) return;
+
+        appendMessage(text, "user");
+        input.value = "";
+        input.disabled = true;
+        sendBtn.disabled = true;
+
+        try {
+          const response = await fetch("/api/agent", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ message: text, sessionId: sessionId }),
+          });
+
+          const data = await response.json();
+
+          if (data.error) {
+            appendMessage(`Error: ${data.error}`, "agent");
+          } else {
+            // Show reasoning steps (optional - good for demo)
+            if (data.logs) {
+              data.logs.forEach((log) => {
+                if (log.thought)
+                  appendMessage(`🤔 ${log.thought}`, "agent", true);
+                if (log.action && log.action !== "Final Answer")
+                  appendMessage(`🛠️ ${log.action}`, "agent", true);
+              });
+            }
+            appendMessage(data.finalResponse, "agent");
+          }
+        } catch (err) {
+          appendMessage("Failed to connect to server.", "agent");
+          console.error(err);
+        } finally {
+          input.disabled = false;
+          sendBtn.disabled = false;
+          input.focus();
+        }
+      }
+
+      sendBtn.addEventListener("click", sendMessage);
+      input.addEventListener("keypress", (e) => {
+        if (e.key === "Enter") sendMessage();
+      });
+    </script>
+  </body>
+</html>

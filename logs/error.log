@@ -1,0 +1,2 @@
+{"level":"\u001b[31merror\u001b[39m","message":"\u001b[31m500 - Cannot read properties of undefined (reading 'map') - /api/agent - POST - ::1\u001b[39m","timestamp":"2026-02-15 08:30:14:3014"}
+{"level":"\u001b[31merror\u001b[39m","message":"\u001b[31m500 - Cannot read properties of undefined (reading 'map') - /api/agent - POST - ::1\u001b[39m","timestamp":"2026-02-15 08:30:57:3057"}

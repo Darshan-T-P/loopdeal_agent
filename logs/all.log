@@ -1,0 +1,56 @@
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅ MongoDB Connected\u001b[39m","timestamp":"2026-02-15 08:28:50:2850"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running on http://localhost:5000\u001b[39m","timestamp":"2026-02-15 08:28:50:2850"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📄 Docs available at http://localhost:5000/api/docs\u001b[39m","timestamp":"2026-02-15 08:28:50:2850"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /api/health \u001b[32m200\u001b[0m 3.961 ms - 60\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:29:39:2939"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /api/docs/ \u001b[32m200\u001b[0m 1.910 ms - 3106\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:29:39:2939"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mPOST /api/agent/chat \u001b[33m404\u001b[0m 14.471 ms - 154\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:29:39:2939"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅ MongoDB Connected\u001b[39m","timestamp":"2026-02-15 08:30:06:306"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running on http://localhost:5000\u001b[39m","timestamp":"2026-02-15 08:30:06:306"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📄 Docs available at http://localhost:5000/api/docs\u001b[39m","timestamp":"2026-02-15 08:30:06:306"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /api/health \u001b[32m200\u001b[0m 4.798 ms - 60\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:30:14:3014"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /api/docs/ \u001b[32m200\u001b[0m 4.932 ms - 3106\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:30:14:3014"}
+{"level":"\u001b[31merror\u001b[39m","message":"\u001b[31m500 - Cannot read properties of undefined (reading 'map') - /api/agent - POST - ::1\u001b[39m","timestamp":"2026-02-15 08:30:14:3014"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mPOST /api/agent \u001b[31m500\u001b[0m 11.835 ms - 52\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:30:14:3014"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅ MongoDB Connected\u001b[39m","timestamp":"2026-02-15 08:30:32:3032"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running on http://localhost:5000\u001b[39m","timestamp":"2026-02-15 08:30:32:3032"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📄 Docs available at http://localhost:5000/api/docs\u001b[39m","timestamp":"2026-02-15 08:30:32:3032"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /api/health \u001b[32m200\u001b[0m 3.908 ms - 60\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:30:57:3057"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /api/docs/ \u001b[32m200\u001b[0m 1.817 ms - 3106\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:30:57:3057"}
+{"level":"\u001b[31merror\u001b[39m","message":"\u001b[31m500 - Cannot read properties of undefined (reading 'map') - /api/agent - POST - ::1\u001b[39m","timestamp":"2026-02-15 08:30:57:3057"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mPOST /api/agent \u001b[31m500\u001b[0m 18.217 ms - 52\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:30:57:3057"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅ MongoDB Connected\u001b[39m","timestamp":"2026-02-15 08:33:17:3317"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running on http://localhost:5000\u001b[39m","timestamp":"2026-02-15 08:33:17:3317"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📄 Docs available at http://localhost:5000/api/docs\u001b[39m","timestamp":"2026-02-15 08:33:17:3317"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅ MongoDB Connected\u001b[39m","timestamp":"2026-02-15 08:34:36:3436"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running on http://localhost:5000\u001b[39m","timestamp":"2026-02-15 08:34:37:3437"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📄 Docs available at http://localhost:5000/api/docs\u001b[39m","timestamp":"2026-02-15 08:34:37:3437"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /api/docs \u001b[36m301\u001b[0m 4.520 ms - 158\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:34:42:3442"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /api/docs/ \u001b[32m200\u001b[0m 2.462 ms - 3106\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:34:42:3442"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /api/docs/swagger-ui-init.js \u001b[32m200\u001b[0m 0.806 ms - 1800\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:34:42:3442"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /api/docs/swagger-ui.css \u001b[32m200\u001b[0m 9.144 ms - 177183\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:34:42:3442"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /api/docs/swagger-ui-standalone-preset.js \u001b[32m200\u001b[0m 8.538 ms - 252451\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:34:42:3442"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /api/docs/swagger-ui-bundle.js \u001b[32m200\u001b[0m 8.245 ms - 1510271\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:34:42:3442"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /api/docs/favicon-32x32.png \u001b[32m200\u001b[0m 1.670 ms - 628\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:34:43:3443"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET / \u001b[36m304\u001b[0m 0.979 ms - -\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:34:57:3457"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /favicon.ico \u001b[33m404\u001b[0m 1.768 ms - 150\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:34:57:3457"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /.well-known/appspecific/com.chrome.devtools.json \u001b[33m404\u001b[0m 0.664 ms - 187\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:35:17:3517"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🤖 New Agent Request: \"Find me a phone under 100000\" (Session: default-session-1771124778999)\u001b[39m","timestamp":"2026-02-15 08:36:18:3618"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m[ReAct] Step 1: Reasoning...\u001b[39m","timestamp":"2026-02-15 08:36:19:3619"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🧠 Thought: The user wants to find a phone. I should use the productSearch tool to find relevant items. They have a budget of 100000.\u001b[39m","timestamp":"2026-02-15 08:36:19:3619"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🛠️ Action: productSearch with input {\"query\":\"phone\",\"maxPrice\":100000}\u001b[39m","timestamp":"2026-02-15 08:36:19:3619"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m👀 Observation: [\u001b[39m\n\u001b[32m  {\u001b[39m\n\u001b[32m    \"id\": \"3\",\u001b[39m\n\u001b[32m    \"name\": \"iPhone 15 Pro\",\u001b[39m\n\u001b[32m    \"price\": 999,\u001b[39m\n\u001b[32m    \"category\": \"Phone\"\u001b[39m\n\u001b[32m  },\u001b[39m\n\u001b[32m  {...\u001b[39m","timestamp":"2026-02-15 08:36:19:3619"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m[ReAct] Step 2: Reasoning...\u001b[39m","timestamp":"2026-02-15 08:36:19:3619"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🧠 Thought: I have the search results. I will assume the user wants me to list them.\u001b[39m","timestamp":"2026-02-15 08:36:19:3619"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mPOST /api/agent \u001b[32m200\u001b[0m 197.250 ms - 1696\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:36:19:3619"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET / \u001b[36m304\u001b[0m 1.056 ms - -\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:36:40:3640"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /.well-known/appspecific/com.chrome.devtools.json \u001b[33m404\u001b[0m 0.716 ms - 187\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:36:40:3640"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET / \u001b[36m304\u001b[0m 1.054 ms - -\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:36:41:3641"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /.well-known/appspecific/com.chrome.devtools.json \u001b[33m404\u001b[0m 0.999 ms - 187\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:36:41:3641"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET / \u001b[36m304\u001b[0m 1.022 ms - -\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:36:42:3642"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /.well-known/appspecific/com.chrome.devtools.json \u001b[33m404\u001b[0m 1.237 ms - 187\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:36:42:3642"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET / \u001b[36m304\u001b[0m 1.152 ms - -\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:36:42:3642"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /.well-known/appspecific/com.chrome.devtools.json \u001b[33m404\u001b[0m 1.272 ms - 187\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:36:42:3642"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET / \u001b[36m304\u001b[0m 1.099 ms - -\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:36:42:3642"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /.well-known/appspecific/com.chrome.devtools.json \u001b[33m404\u001b[0m 1.538 ms - 187\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:36:42:3642"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET / \u001b[36m304\u001b[0m 0.791 ms - -\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:36:43:3643"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /.well-known/appspecific/com.chrome.devtools.json \u001b[33m404\u001b[0m 0.839 ms - 187\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:36:43:3643"}
