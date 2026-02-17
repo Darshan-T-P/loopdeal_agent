@@ -54,3 +54,41 @@
 {"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /.well-known/appspecific/com.chrome.devtools.json \u001b[33m404\u001b[0m 1.538 ms - 187\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:36:42:3642"}
 {"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET / \u001b[36m304\u001b[0m 0.791 ms - -\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:36:43:3643"}
 {"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /.well-known/appspecific/com.chrome.devtools.json \u001b[33m404\u001b[0m 0.839 ms - 187\u001b[0m\u001b[39m","timestamp":"2026-02-15 08:36:43:3643"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅ MongoDB Connected\u001b[39m","timestamp":"2026-02-17 09:10:21:1021"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running on http://localhost:5000\u001b[39m","timestamp":"2026-02-17 09:10:21:1021"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📄 Docs available at http://localhost:5000/api/docs\u001b[39m","timestamp":"2026-02-17 09:10:21:1021"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /api/docs \u001b[36m301\u001b[0m 4.759 ms - 158\u001b[0m\u001b[39m","timestamp":"2026-02-17 09:10:46:1046"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /api/docs/ \u001b[32m200\u001b[0m 2.379 ms - 3106\u001b[0m\u001b[39m","timestamp":"2026-02-17 09:10:46:1046"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /api/docs/swagger-ui-init.js \u001b[32m200\u001b[0m 1.868 ms - 1800\u001b[0m\u001b[39m","timestamp":"2026-02-17 09:10:46:1046"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /api/docs/swagger-ui.css \u001b[32m200\u001b[0m 11.261 ms - 177183\u001b[0m\u001b[39m","timestamp":"2026-02-17 09:10:46:1046"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /api/docs/swagger-ui-standalone-preset.js \u001b[32m200\u001b[0m 8.950 ms - 252451\u001b[0m\u001b[39m","timestamp":"2026-02-17 09:10:46:1046"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /api/docs/swagger-ui-bundle.js \u001b[32m200\u001b[0m 8.895 ms - 1510271\u001b[0m\u001b[39m","timestamp":"2026-02-17 09:10:46:1046"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /api/docs/favicon-32x32.png \u001b[32m200\u001b[0m 3.292 ms - 628\u001b[0m\u001b[39m","timestamp":"2026-02-17 09:10:46:1046"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET / \u001b[32m200\u001b[0m 1.853 ms - 5061\u001b[0m\u001b[39m","timestamp":"2026-02-17 09:10:59:1059"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /favicon.ico \u001b[33m404\u001b[0m 1.964 ms - 150\u001b[0m\u001b[39m","timestamp":"2026-02-17 09:10:59:1059"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🤖 New Agent Request: \"Find me a phone under 100000\" (Session: default-session-1771299926757)\u001b[39m","timestamp":"2026-02-17 09:15:26:1526"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m[ReAct] Step 1: Reasoning...\u001b[39m","timestamp":"2026-02-17 09:15:26:1526"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🧠 Thought: The user wants to find a phone. I should use the productSearch tool to find relevant items. They have a budget of 100000.\u001b[39m","timestamp":"2026-02-17 09:15:26:1526"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🛠️ Action: productSearch with input {\"query\":\"phone\",\"maxPrice\":100000}\u001b[39m","timestamp":"2026-02-17 09:15:26:1526"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m👀 Observation: [\u001b[39m\n\u001b[32m  {\u001b[39m\n\u001b[32m    \"id\": \"3\",\u001b[39m\n\u001b[32m    \"name\": \"iPhone 15 Pro\",\u001b[39m\n\u001b[32m    \"price\": 999,\u001b[39m\n\u001b[32m    \"category\": \"Phone\"\u001b[39m\n\u001b[32m  },\u001b[39m\n\u001b[32m  {...\u001b[39m","timestamp":"2026-02-17 09:15:26:1526"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m[ReAct] Step 2: Reasoning...\u001b[39m","timestamp":"2026-02-17 09:15:26:1526"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🧠 Thought: I have the search results. I will assume the user wants me to list them.\u001b[39m","timestamp":"2026-02-17 09:15:26:1526"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mPOST /api/agent \u001b[32m200\u001b[0m 128.521 ms - 1696\u001b[0m\u001b[39m","timestamp":"2026-02-17 09:15:26:1526"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /.well-known/appspecific/com.chrome.devtools.json \u001b[33m404\u001b[0m 0.437 ms - 187\u001b[0m\u001b[39m","timestamp":"2026-02-17 09:16:16:1616"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m✅ MongoDB Connected\u001b[39m","timestamp":"2026-02-17 09:17:16:1716"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🚀 Server running on http://localhost:5000\u001b[39m","timestamp":"2026-02-17 09:17:16:1716"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m📄 Docs available at http://localhost:5000/api/docs\u001b[39m","timestamp":"2026-02-17 09:17:16:1716"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET / \u001b[32m200\u001b[0m 3.135 ms - 5276\u001b[0m\u001b[39m","timestamp":"2026-02-17 09:18:05:185"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mGET /.well-known/appspecific/com.chrome.devtools.json \u001b[33m404\u001b[0m 2.790 ms - 187\u001b[0m\u001b[39m","timestamp":"2026-02-17 09:18:05:185"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🤖 New Agent Request: \"hii\" (Session: sess-yamspz162)\u001b[39m","timestamp":"2026-02-17 09:18:09:189"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m[ReAct] Step 1: Reasoning...\u001b[39m","timestamp":"2026-02-17 09:18:09:189"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🧠 Thought: The user is greeting me or asking a question I cannot answer with tools.\u001b[39m","timestamp":"2026-02-17 09:18:09:189"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mPOST /api/agent \u001b[32m200\u001b[0m 57.506 ms - 459\u001b[0m\u001b[39m","timestamp":"2026-02-17 09:18:09:189"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🤖 New Agent Request: \"find a phone under 1000\" (Session: sess-yamspz162)\u001b[39m","timestamp":"2026-02-17 09:18:20:1820"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m[ReAct] Step 1: Reasoning...\u001b[39m","timestamp":"2026-02-17 09:18:20:1820"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🧠 Thought: The user wants to find a phone. I should use the productSearch tool to find relevant items. They have a budget of 1000.\u001b[39m","timestamp":"2026-02-17 09:18:20:1820"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🛠️ Action: productSearch with input {\"query\":\"phone\",\"maxPrice\":1000}\u001b[39m","timestamp":"2026-02-17 09:18:20:1820"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m👀 Observation: [\u001b[39m\n\u001b[32m  {\u001b[39m\n\u001b[32m    \"id\": \"3\",\u001b[39m\n\u001b[32m    \"name\": \"iPhone 15 Pro\",\u001b[39m\n\u001b[32m    \"price\": 999,\u001b[39m\n\u001b[32m    \"category\": \"Phone\"\u001b[39m\n\u001b[32m  },\u001b[39m\n\u001b[32m  {...\u001b[39m","timestamp":"2026-02-17 09:18:20:1820"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m[ReAct] Step 2: Reasoning...\u001b[39m","timestamp":"2026-02-17 09:18:20:1820"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m🧠 Thought: I have the search results. I will assume the user wants me to list them.\u001b[39m","timestamp":"2026-02-17 09:18:20:1820"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32m\u001b[0mPOST /api/agent \u001b[32m200\u001b[0m 45.624 ms - 1332\u001b[0m\u001b[39m","timestamp":"2026-02-17 09:18:20:1820"}
